@@ -62,6 +62,13 @@ The supplied source also describes many worlds and an inclusive particular:
 
 The wiki preserves this as a source-internal distinction: encompassing space, many particulars, and an inclusive particular from which further worlds extend. The engineering mapping represents whole-place, particular-place, and nested-place relations. This is not a claim that the graph is identical to the source's cosmology.
 
+
+## 5A. Universal and particular place — superposition principle
+
+The 360-point totality is the inclusive address architecture of Place. It represents the superposition of place possibilities in the project's ontological/architectural sense: every anchor can connect to the full range of place-definitions, scales, spatial structures, and phenomena through typed relations. A particular anchor is a portal into this inclusive field, not an isolated angular coordinate. See [Principle of the Universal and Particular Place](PLACE_SUPERPOSITION_PRINCIPLE.md) and the [Research Catalogue](PLACE_RESEARCH_CATALOGUE.md).
+
+This project meaning of superposition is not automatically identical to quantum-mechanical superposition or to a multiverse interpretation. Those are separate research connections requiring their own formal definitions and evidence.
+
 ## 6. Hyperlinks are spatial relations, not decoration
 
 | Edge | Meaning |
