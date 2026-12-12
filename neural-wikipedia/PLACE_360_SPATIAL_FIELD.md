@@ -21,7 +21,7 @@ The supplied *Etz Chaim* passage says:
 
 Within that cosmological account, circularity and equality around the sides are explicit characteristics of the described space. The wiki uses the circle as the primary formal image of closure, surrounding relation, and equal angular address—not as a restriction that every place must lie on a two-dimensional ring.
 
-The mathematical circle is the governing base form. A sphere, its interior, shells, center, radial directions, and nested spatial structures are spatial extensions and embeddings that must preserve the declared circular boundary/closure relation where relevant. A circle, disk, sphere surface, and sphere volume are distinct spatial objects.
+The mathematical circle is the governing base form and the optimal compact representation of the inclusive place-field in this project. It is not merely one layer placed beside the 360 anchors or beside the Gra's 32-path material: the circle is the encompassing form within which the totality of possible place-relations is conceptually represented. The 360 addresses and the 32-path distinctions articulate aspects of that same inclusive field at different levels of description. A sphere, its interior, shells, center, radial directions, and nested spatial structures are spatial realizations or extensions that must preserve the declared circular boundary/closure relation where relevant. A circle, disk, sphere surface, and sphere volume remain distinct geometric objects.
 
 This is an engineering formalization inspired by the source. The passage does not itself specify a 360-node computer architecture, Cartesian coordinates, a sphere model, or a multiverse theory.
 
@@ -104,7 +104,7 @@ The 360 layer answers: **where is a place or relation addressed within the overa
 
 The 32-path layer answers: **through which sefirotic and letter-structured distinctions is a given formation described?**
 
-The two layers can be linked by typed relations, but they must not be collapsed into one numbering system. A letter is not an angular coordinate; a sefirah is not a point on the circumference; and a 32-path classification does not by itself generate a 360-degree geometric division.
+The 360 and 32 are not competing counts and are not two unrelated systems. They are different articulations of the same encompassing place-model: 360 supplies the addressable totality of place-points, while 32 supplies a differentiated description through sefirot and letters. The circle is the inclusive geometric form that can hold both descriptions without reducing one to the other. A letter is not thereby an angular coordinate, a sefirah is not thereby a point on the circumference, and the 32-path account does not by itself derive the 360 count.
 
 ### The three mothers and seven doubles
 
@@ -118,26 +118,30 @@ Accordingly, the wiki stores two separate records:
 
 No claim of exact mathematical identity is made until the original wording and derivation have been verified.
 
-## 5C. Interface between the Gra and Rabbi Chaim Vital
+## 5C. The encompassing circle: Ari, Gra, and the semantic form of Place
 
-The supplied Gra excerpt and the *Etz Chaim* material associated with Rabbi Chaim Vital are connected in this architecture, but they approach the subject through different descriptive systems.
+The user's architectural clarification is that the circle described in the *Etz Chaim* account of the vacant space is the encompassing form of the model. It is not to be read as a narrow diagram of an empty ring alone. Semantically, it represents the optimal geometric form for holding the full potential field of Place: the whole and the particular, the 360 addressable directions/points, interior and boundary, and the differentiated structures that can be described through the Gra's 32 paths. The circle is the common encompassing representation; the 360 and 32 descriptions articulate what can be distinguished within it.
+
+This is a project-level synthesis of the supplied sources, not a claim that the Ari explicitly enumerated 360 points or that the Gra explicitly described the Ari's vacant-space diagram. The Ari's passage, as supplied, describes the form and spatial condition; it does not enumerate all the semantic contents that the project proposes to represent through that form.
+
+The Gra excerpt and the *Etz Chaim* material associated with Rabbi Chaim Vital approach the subject through different textual systems. The Gra passage is not a description of the Ari's lights emerging from the eyes; it is a separate discussion involving the 32 paths, letters, sefirot, numerical/geometrical relations, and body/world analogies. Its relevance here is the structural and mathematical articulation that can be situated within the encompassing place-form, not an identity of subject matter.
 
 | Aspect | Gra excerpt on the 32 paths | Vital / *Etz Chaim* source layer |
 |---|---|---|
-| Primary organization | 10 sefirot + 22 letters | Circular space, surrounding light, contraction, line, and unfolding worlds |
-| Main emphasis in the supplied material | Numerical, letter-based, sefirotic and body analogies | Cosmological and spatial formation |
-| Role in the architecture | Describes differentiated structural elements and paths | Describes the spatial field and its unfolding structure |
-| Link to the 360 model | Supplies a distinct 32-path semantic layer | Supplies source material for the circle/place layer |
+| Subject in the supplied passage | 10 sefirot + 22 letters; numerical/geometrical relations; body and world analogies | Circular vacant space, surrounding light, contraction, line, and unfolding worlds |
+| What it explicitly describes | Its own 32-path framework; not the Ari's eye-lights passage | The spatial form and cosmological process stated in the passage |
+| Role in the integrated model | Supplies a further articulation of structural distinctions that can be represented within the encompassing place-form | Supplies the encompassing circular form of the place-field |
+| Relation to 360 | Does not independently state the project's 360-anchor architecture | Does not explicitly enumerate 360 anchors; the 360 mapping is the project's formal articulation of the circle |
 
-**Interface rule:** connect the two systems through explicit relation types—such as 'corresponds-to', 'describes', 'unfolds-through', 'letter-structure-of', and 'source-parallel-to'—only where a source or a clearly labelled project interpretation supports the link. Do not assert that the Gra's 32 paths are identical to the 360 anchors, or that the two authors use one interchangeable mathematical model.
+**Interface rule:** the systems are integrated under one encompassing representation, but their source boundaries remain intact. Use relation types such as 'articulates-within', 'describes', 'unfolds-through', 'letter-structure-of', and 'source-parallel-to'. Do not turn a project-level synthesis into a historical quotation.
 
-For this page, the project-level synthesis is:
-- the circle and its spatial relations provide a place-field;
-- the 360 anchors provide a navigable address layer for that field;
-- the ten sefirot and twenty-two letters provide a 32-element structural/letter layer;
-- links between these layers express documented correspondences or explicitly marked interpretations.
+For this page, the integrated model is:
+- the circle is the encompassing geometric-semantic form of Place;
+- the 360 anchors articulate the addressable totality of points and place-possibilities represented by that form;
+- the 10 sefirot and 22 letters articulate a 32-path structure that can also be represented within that same inclusive form;
+- interior, boundary, whole, particular, and nested spatial structures are not outside the circle-model but among the distinctions it is intended to accommodate.
 
-This synthesis is an architectural proposal for the neural encyclopedia, not a quotation from either source and not proof that either author formulated the modern 360-anchor model.
+This is the project's semantic-architectural reading of the sources. It does not claim that either author explicitly formulated the modern 360-anchor encyclopedia.
 
 ## 6. Hyperlinks are spatial relations, not decoration
 
@@ -203,5 +207,6 @@ The architecture can represent multiple distinct spatial domains and relations a
 8. Unassigned anchors remain unassigned.
 9. Every hyperlink has a typed relation and traceable evidence.
 10. Neural execution and semantic completeness are not claimed before implementation and tests.
-11. The 32 paths (10 sefirot + 22 letters) are not conflated with the 360 place-address anchors.
+11. The 32 paths (10 sefirot + 22 letters) and the 360 anchors remain distinct descriptions within one encompassing circle-model; neither count is substituted for the other.
 12. Historical source correspondences are not upgraded to mathematical identities without a verified derivation.
+13. The Ari's circular vacant-space description is treated as the encompassing geometric-semantic form; the 360 and Gra's 32-path material are articulated within that form without falsely attributing their full synthesis to either source.
