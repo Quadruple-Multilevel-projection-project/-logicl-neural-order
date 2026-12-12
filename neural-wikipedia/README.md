@@ -1,19 +1,21 @@
-# Neural Wikipedia — Place Architecture (360°)
+# Neural Wikipedia — Place 360
 
-**Status:** SPECIFIED / first implementation slice committed for review  
-**Scope:** circular place model, 360 addressable angular positions, nested local places, and provenance-preserving hyperlinks.
+**Status:** FORMAL MODEL / implementation in progress  
+**Core object:** 360 abstract, addressable Place anchors  
+**Scope:** whole and particular place; circular closure; 2D/3D spatial embeddings; interiors, boundaries, surfaces, volumes, nested spaces, and typed hyperlinks.
 
 ## Purpose
 
-This wiki models **Place** as a whole-and-part structure. The circle is the governing geometric form in this project because the supplied *Etz Chaim* passage describes the vacant space as circular and equal on every side: “וזה מקום החלל הוא עגול בהשואה אחת מכל צדדיו”. The passage is a source-internal statement in the Ari's cosmological account. The wiki records that source claim faithfully and separately marks the engineering mapping built from it.
+This wiki defines a spatial knowledge architecture. Its 360 points are abstract anchors that can represent and connect the whole range of place structures—not merely 360 angular positions on one flat circumference. The circle remains the governing base form because the supplied *Etz Chaim* passage explicitly describes the space as circular and equal on every side. The 360° circle supplies closure and the first address model; the architecture extends into the interior and into three-dimensional and nested spatial structures.
 
-The 360° representation is therefore used as a circular coordinate/addressing architecture, not as a claim that the source explicitly enumerates 360 metaphysical parts.
+The 360 index values are stable addresses, not physical angles, ontological ranks, or a claim that reality contains only 360 places. Each anchor may resolve to a source-grounded page with its own spatial type, boundary, coordinate frame, content, and relations. Unassigned anchors stay unassigned.
 
 ## Main navigation
 
+- [Place 360 — the abstract spatial field](PLACE_360_SPATIAL_FIELD.md)
 - [Place: source basis and epistemic definition](PLACE_SOURCE_AND_EPISTEMIC_DEFINITION.md)
-- [Circular 360° architecture and point schema](CIRCULAR_PLACE_360_ARCHITECTURE.md)
-- [360-point address registry](PLACE_360_POINT_REGISTRY.json)
+- [Circular and three-dimensional architecture](CIRCULAR_PLACE_360_ARCHITECTURE.md)
+- [360 abstract anchor registry](PLACE_360_POINT_REGISTRY.json)
 - [Neural place-generation algorithm](NEURAL_PLACE_GENERATION_ALGORITHM.md)
 - [Source/interpretation/implementation boundaries](EVIDENCE_AND_BOUNDARY_RULES.md)
 - [Image assets and provenance](IMAGE_ASSET_REGISTER.md)
@@ -22,33 +24,41 @@ The 360° representation is therefore used as a circular coordinate/addressing a
 
 ```mermaid
 flowchart TB
-  W[Whole Place / circular domain]
-  W --> C[360° address space]
-  C --> P[Addressable point]
-  P --> L[Local Place]
-  L --> N[Nested points and sub-places]
-  P --> H[Hyperlinks to related points]
-  P --> S[Source and provenance]
-  P --> V[Validation / LOCK / ABSTAIN]
+  W[Whole Place] --> C[Circular closure / 360 base form]
+  C --> F[Abstract spatial field]
+  F --> A[360 abstract address anchors]
+  F --> B[Boundary / circumference]
+  F --> I[Interior / disk / region]
+  F --> S[Sphere surface]
+  F --> V[Sphere volume / 3D interior]
+  F --> N[Nested and embedded places]
+  A --> H[Typed hyperlinks]
+  H --> P[Parent / part / contains / intersects / projects]
+  A --> R[Source lineage and validation]
+  N --> X[Further local spatial structures]
 ```
-
-Each point is an addressable place record, not merely a dot on a picture. A point resolves to its own bounded content, outgoing and incoming relations, source lineage, and status. A local place may itself contain a further circular address space. This is recursive containment, not an assertion that all places have identical contents.
 
 ## Core invariants
 
-1. **Whole/part distinction:** a point is not identical to the whole circle.
-2. **Circular closure:** angular addresses wrap around at 360°; 0° and 360° are the same angular boundary, not two different places.
-3. **Equal angular step:** the base address layer uses 1° increments as a coordinate convention. This does not prove equal semantic size or equal content.
-4. **No forced content:** an unpopulated point remains RESERVED / NOT_YET_VERIFIED. Never invent its subject.
-5. **Nested place:** a point may contain a local place only when its boundary, identity, and source are defined.
-6. **Typed relations:** contains, part-of, adjacent-to, points-to, derived-from, and overlaps remain distinct.
-7. **Provenance:** source text, extraction, formalization, derivation, mapping, implementation, and verification are separate states.
-8. **No source promotion:** the Ari's cosmological description is not silently converted into an empirical physical claim or a proven computer algorithm.
+1. The circle is the governing base form, not a restriction to a flat ring.
+2. The 360 anchors are abstract addresses; index does not equal angle or meaning.
+3. The field includes boundaries and interiors, 2D regions, 3D surfaces and volumes, and explicitly declared nested/embedded structures.
+4. Circle, disk, sphere surface, sphere volume, center, and nested place are distinct types.
+5. Every spatial assignment declares dimensionality, topology, coordinate frame, and boundary where relevant.
+6. Typed hyperlinks preserve containment, part-of, boundary-of, interior-of, surface-of, center-of, intersection, overlap, adjacency, embedding, and projection as distinct relations.
+7. Source cosmological claims remain distinct from engineering mappings.
+8. Multiverse models may be represented as separate domains, but this architecture does not prove a multiverse.
+9. Unassigned anchors remain UNASSIGNED; no meanings are invented.
+10. Neural runtime, automatic generation, and semantic completeness are not claimed before executable implementation and tests.
 
-## First implementation scope
+## What the 360 anchors represent
 
-This commit establishes the wiki entry point, a circular place schema, a 360-address registry, a generation algorithm specification, evidence rules, and an image asset register. It does **not** claim a running neural engine or 360 semantically populated articles.
+The 360 IDs are the addressable skeleton of the wiki. A point is not merely a dot in a drawing: it can open a complete page describing a referent, spatial role, scope, coordinate frame, source, and typed links. A place may itself contain further places and spatial structures. This recursive whole/part architecture allows a point to resolve to a local circle, a region within a sphere, a surface, a volume, or another defined topology—only when the relevant source or explicit derivation supports that assignment.
 
-## Governing WANGA alignment
+## Source and interpretation boundary
 
-The upper triad remains Neural Wikipedia, Neural Index, and Neural Orchestrator. The place wiki is the knowledge/source environment; the index resolves stable IDs and relations; the orchestrator routes extraction, formalization, validation, and rendering. Every displayed item must retain source lineage. Missing source or missing rule triggers ABSTAIN rather than plausible completion.
+The supplied *Etz Chaim* passages describe circular space and distinguish an inclusive particular from the many worlds/particulars extending from it. The extension to 360 abstract anchors, 3D spatial embeddings, recursive graph records, and neural page generation is an engineering formalization, not a verbatim statement from the source.
+
+## Current implementation status
+
+This is a documentation/data-model update. A running neural engine, automatic page generation, 3D renderer, live graph traversal, and verified multiverse-related physical model remain NOT_YET_VERIFIED.
