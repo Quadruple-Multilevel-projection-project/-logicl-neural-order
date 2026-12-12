@@ -143,6 +143,25 @@ For this page, the integrated model is:
 
 This is the project's semantic-architectural reading of the sources. It does not claim that either author explicitly formulated the modern 360-anchor encyclopedia.
 
+## 5D. The circle as a generative principle of maximal representation
+
+**Core architectural correction:** the circle in the Ari's diagram is not the final subject and must not be interpreted as a claim that the physical or mathematical circle alone is the universal object. The drawn circle is a *representation of a principle*: choose or construct a form capable of expressing the greatest attainable range of relevant parameters, relations, boundaries, directions, internal points, and whole–part configurations within a defined inquiry.
+
+The diagram therefore points beyond its visible geometry. Its semantic force is the principle of **maximal representational completeness**: a form is selected because, under the chosen axioms, dimensions, and research instruments, it can accommodate and organize the maximum relevant set of distinctions without prematurely discarding them. The circle is the source image or exemplary configuration in the text; the encyclopedia generalizes the representational principle, not the literal shape.
+
+### Consequences for the neural encyclopedia
+
+1. **Form versus principle:** distinguish the drawn circular form from the general principle it exemplifies. Do not equate every possible place, space, or reality with a literal circle.
+2. **Maximum parameters:** represent the relevant parameter space as broadly as the inquiry permits. State which parameters are included, which are excluded, and what instrument or discipline defines the selection.
+3. **360 as an articulation, not a restriction:** the 360-point scheme is one structured way to index angular/circular relations. It does not exhaust all possible parameters, interior points, 3D configurations, or other kinds of place.
+4. **Whole and particular:** each addressable point may be related to local structures and to the encompassing field, but the relation must be typed and defined rather than assumed.
+5. **Cross-disciplinary projections:** geometry, arithmetic, letter-structure, sefirotic description, topology, physics, and other disciplines may expose different parameter sets. Their descriptions can be connected while preserving their distinct definitions and evidential status.
+6. **Optimality is conditional:** “optimal” means optimal relative to declared representational goals, constraints, axioms, and measurement tools. It is not an unqualified proof that the circle is the optimal shape for every scientific or metaphysical task.
+
+### Source boundary
+
+The Ari's diagram and accompanying text are the historical source for the circular vacant-space image and its stated spatial relations. The interpretation of that image as a general principle of maximal parameter representation is the project's semantic-architectural reading. It must be labelled as such unless a direct textual passage establishes that the Ari explicitly formulated the generalized principle in those terms.
+
 ## 6. Hyperlinks are spatial relations, not decoration
 
 | Edge | Meaning |
