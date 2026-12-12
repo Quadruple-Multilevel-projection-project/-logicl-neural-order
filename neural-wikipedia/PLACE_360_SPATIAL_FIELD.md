@@ -3,7 +3,7 @@
 **Page ID:** PLACE-360-SPATIAL-FIELD  
 **Parent:** PLACE-WHOLE-001  
 **Status:** FORMAL MODEL / spatial assignment OPEN  
-**Version:** 0.2
+**Version:** 0.3
 
 ## 1. Definition
 
@@ -62,12 +62,82 @@ The supplied source also describes many worlds and an inclusive particular:
 
 The wiki preserves this as a source-internal distinction: encompassing space, many particulars, and an inclusive particular from which further worlds extend. The engineering mapping represents whole-place, particular-place, and nested-place relations. This is not a claim that the graph is identical to the source's cosmology.
 
-
 ## 5A. Universal and particular place — superposition principle
 
 The 360-point totality is the inclusive address architecture of Place. It represents the superposition of place possibilities in the project's ontological/architectural sense: every anchor can connect to the full range of place-definitions, scales, spatial structures, and phenomena through typed relations. A particular anchor is a portal into this inclusive field, not an isolated angular coordinate. See [Principle of the Universal and Particular Place](PLACE_SUPERPOSITION_PRINCIPLE.md) and the [Research Catalogue](PLACE_RESEARCH_CATALOGUE.md).
 
 This project meaning of superposition is not automatically identical to quantum-mechanical superposition or to a multiverse interpretation. Those are separate research connections requiring their own formal definitions and evidence.
+
+## 5B. The 32 paths: ten sefirot and twenty-two letters
+
+### Source excerpt supplied for this entry
+
+The user supplied a passage attributed to the Gra's commentary on *Sefer Yetzirah*. The excerpt begins:
+
+> בשלשים ושתים. כמו שמפורש במשנה ב' עשר ספירות וכו' ועשרים ושתים.
+
+The passage relates the thirty-two paths to:
+- ten sefirot;
+- twenty-two letters;
+- a numerical/geometrical discussion of a surrounding line and its diagonal/diameter;
+- the division of the ten into three mother letters and seven double letters;
+- the numerical values ten and twenty-two in the stated construction;
+- an anthropomorphic analogy in which the paths are concealed in the brain, associated with Chokhmah, and distributed through the spinal cord and body;
+- a sefirotic correspondence involving primordial Chokhmah / מוחא סתימאה, Chokhmah, and the Chokhmah of Zeir Anpin;
+- the thirty-two divine names in the account of the six days of Genesis, followed by three names associated in the passage with the three books;
+- the image of the beginning in spirit, its articulation in water (identified in the passage with Chokhmah), and its extension through the six extremities of the world.
+
+**Source boundary:** this entry records the content of the excerpt supplied in the conversation. The linked Google share URL could not be opened in the available source reader, so the full edition, exact commentary location, and textual variants have not yet been independently checked. The quotation and its attribution must remain provisional until the source itself is accessible.
+
+### Architectural reading for the neural encyclopedia
+
+The thirty-two paths are not another count of the 360 anchors. They describe a different organizational layer:
+
+| Layer | Count / elements | Function in the model |
+|---|---|---|
+| Place-address layer | 360 abstract anchors | Addresses and navigational coverage of the place-field |
+| Sefirotic layer | 10 sefirot | Structural / ontological distinctions |
+| Letter layer | 22 Hebrew letters | Differentiated letter-elements and their relations |
+| Combined path layer | 32 paths | A joined structure of ten sefirot and twenty-two letters |
+
+The 360 layer answers: **where is a place or relation addressed within the overall field?**
+
+The 32-path layer answers: **through which sefirotic and letter-structured distinctions is a given formation described?**
+
+The two layers can be linked by typed relations, but they must not be collapsed into one numbering system. A letter is not an angular coordinate; a sefirah is not a point on the circumference; and a 32-path classification does not by itself generate a 360-degree geometric division.
+
+### The three mothers and seven doubles
+
+The supplied excerpt says that the ten are divided into three mother letters and seven double letters, and relates the stated construction to the numbers ten and twenty-two. The encyclopedia must preserve this as the Gra's presented correspondence, rather than silently converting it into a modern geometric theorem.
+
+The excerpt's numerical statement—seven associated with a surrounding value of twenty-two and three with a value of ten—requires its own mathematical note. In ordinary circle geometry, circumference-to-diameter is governed by π; for example, a diameter of seven gives a circumference of approximately 21.99, commonly rounded to 22. This explains one familiar 22/7 approximation, but it does **not** independently verify every step or every term in the Gra's specific construction. The word translated as “diagonal” must be checked against the original Hebrew context before identifying it unconditionally with the modern diameter.
+
+Accordingly, the wiki stores two separate records:
+1. **Textual correspondence:** the numerical and letter-division scheme as stated in the supplied Gra excerpt.
+2. **Mathematical analysis:** a separate examination of the geometric quantities, definitions, approximations, and assumptions used in that scheme.
+
+No claim of exact mathematical identity is made until the original wording and derivation have been verified.
+
+## 5C. Interface between the Gra and Rabbi Chaim Vital
+
+The supplied Gra excerpt and the *Etz Chaim* material associated with Rabbi Chaim Vital are connected in this architecture, but they approach the subject through different descriptive systems.
+
+| Aspect | Gra excerpt on the 32 paths | Vital / *Etz Chaim* source layer |
+|---|---|---|
+| Primary organization | 10 sefirot + 22 letters | Circular space, surrounding light, contraction, line, and unfolding worlds |
+| Main emphasis in the supplied material | Numerical, letter-based, sefirotic and body analogies | Cosmological and spatial formation |
+| Role in the architecture | Describes differentiated structural elements and paths | Describes the spatial field and its unfolding structure |
+| Link to the 360 model | Supplies a distinct 32-path semantic layer | Supplies source material for the circle/place layer |
+
+**Interface rule:** connect the two systems through explicit relation types—such as 'corresponds-to', 'describes', 'unfolds-through', 'letter-structure-of', and 'source-parallel-to'—only where a source or a clearly labelled project interpretation supports the link. Do not assert that the Gra's 32 paths are identical to the 360 anchors, or that the two authors use one interchangeable mathematical model.
+
+For this page, the project-level synthesis is:
+- the circle and its spatial relations provide a place-field;
+- the 360 anchors provide a navigable address layer for that field;
+- the ten sefirot and twenty-two letters provide a 32-element structural/letter layer;
+- links between these layers express documented correspondences or explicitly marked interpretations.
+
+This synthesis is an architectural proposal for the neural encyclopedia, not a quotation from either source and not proof that either author formulated the modern 360-anchor model.
 
 ## 6. Hyperlinks are spatial relations, not decoration
 
@@ -86,8 +156,11 @@ This project meaning of superposition is not automatically identical to quantum-
 | nested-in | contained place with its own boundary |
 | projects-to | mapping into another coordinate model |
 | derived-from | explicit source or transformation lineage |
+| corresponds-to | a documented or explicitly interpreted correspondence between distinct systems |
+| describes | one source-layer describes an element or structure in another layer |
+| unfolds-through | a source describes a progression through specified elements |
 
-These relations are not interchangeable. A surface is not its volume; an intersection is not identity; a hyperlink is not proof of containment.
+These relations are not interchangeable. A surface is not its volume; an intersection is not identity; a hyperlink is not proof of containment. Correspondence is not identity, and an architectural link is not proof that two historical authors held the same theory.
 
 ## 7. Relation to multiverse models
 
@@ -114,6 +187,8 @@ The architecture can represent multiple distinct spatial domains and relations a
 - The precise mapping between the source hierarchy and geometric embedding: OPEN.
 - Whether a particular place is circular, spherical, volumetric, or another topology: determined per source/domain, not assumed.
 - Whether the model is applied to a physical multiverse theory: OPEN and outside the supplied source excerpt.
+- The exact textual source, edition, and location of the supplied Gra excerpt: OPEN pending access to the linked source.
+- The precise meaning of the source's geometric term translated here as “diagonal,” and the complete derivation of the ten/twenty-two numerical relation: OPEN pending source collation and mathematical reconstruction.
 - The executable neural mechanism for generating, indexing, validating, and traversing places: NOT_YET_VERIFIED.
 
 ## 10. Acceptance invariants
@@ -128,3 +203,5 @@ The architecture can represent multiple distinct spatial domains and relations a
 8. Unassigned anchors remain unassigned.
 9. Every hyperlink has a typed relation and traceable evidence.
 10. Neural execution and semantic completeness are not claimed before implementation and tests.
+11. The 32 paths (10 sefirot + 22 letters) are not conflated with the 360 place-address anchors.
+12. Historical source correspondences are not upgraded to mathematical identities without a verified derivation.
