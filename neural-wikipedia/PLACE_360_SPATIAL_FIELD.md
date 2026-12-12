@@ -162,6 +162,25 @@ The diagram therefore points beyond its visible geometry. Its semantic force is 
 
 The Ari's diagram and accompanying text are the historical source for the circular vacant-space image and its stated spatial relations. The interpretation of that image as a general principle of maximal parameter representation is the project's semantic-architectural reading. It must be labelled as such unless a direct textual passage establishes that the Ari explicitly formulated the generalized principle in those terms.
 
+## 5E. Semantic completeness is not a 360-degree visualization
+
+The 360-degree model is a geometric/indexing articulation of the encompassing principle, not its semantic completion. A circular visualization can display angular positions, but it does not by itself define what each point means, what entities or relations it contains, how points connect to whole and particular places, or how the same place-structure is expressed across abstract, spatial, and other dimensions.
+
+The encyclopedia must therefore maintain two linked but non-identical representations:
+
+- **Geometric/demonstrative representation:** the circle, 360 angular addresses, spatial interiors, boundaries, and higher-dimensional projections.
+- **Semantic representation:** typed concepts, definitions, attributes, relations, constraints, provenance, possible states, and transformations associated with each address and with the field as a whole.
+
+A point is not semantically represented merely because it has an angle or coordinate. It becomes a semantic node only when its meaning, scope, attributes, relations, source, and epistemic status are specified. The graph must also represent relations between points and the rules by which local descriptions compose into a whole.
+
+### Completeness principle and proportional structure
+
+The project is investigating whether a formal proportional or recursive principle—possibly related to the golden ratio—can model the relation between whole and parts, between levels of description, or between successive refinements of a representation. This is a **research hypothesis**, not an established result. The golden ratio has a precise mathematical definition as a self-similar division in which the ratio of the whole to the larger part equals the ratio of the larger part to the smaller part. That definition alone does not establish that it governs semantic completeness, all dimensions, or the 360-point architecture.
+
+Accordingly, do not hard-code the golden ratio as the universal completeness constant. First define the abstract quantities being compared, the transformation or recursion, the invariance expected across levels, and the criterion for optimality. Then test whether the resulting equations yield the golden ratio, another fixed point, a family of ratios, or no single scalar ratio at all.
+
+**Validation requirement:** distinguish (a) visual coverage, (b) geometric or mathematical completeness under explicit axioms, and (c) semantic completeness of meaning and relations. Evidence for one does not automatically prove the others.
+
 ## 6. Hyperlinks are spatial relations, not decoration
 
 | Edge | Meaning |
