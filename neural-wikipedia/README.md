@@ -13,6 +13,8 @@ The 360 index values are stable addresses, not physical angles, ontological rank
 ## Main navigation
 
 - [Place 360 — the abstract spatial field](PLACE_360_SPATIAL_FIELD.md)
+- [Principle of the Universal and Particular Place — Place Superposition](PLACE_SUPERPOSITION_PRINCIPLE.md)
+- [Research Catalogue — Place, Space, Totality, and Superposition](PLACE_RESEARCH_CATALOGUE.md)
 - [Place: source basis and epistemic definition](PLACE_SOURCE_AND_EPISTEMIC_DEFINITION.md)
 - [Circular and three-dimensional architecture](CIRCULAR_PLACE_360_ARCHITECTURE.md)
 - [360 abstract anchor registry](PLACE_360_POINT_REGISTRY.json)
