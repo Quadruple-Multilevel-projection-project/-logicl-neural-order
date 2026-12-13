@@ -5,7 +5,6 @@
 **Scope:** whole and particular place; circular closure; 2D/3D spatial embeddings; interiors, boundaries, surfaces, volumes, nested spaces, and typed hyperlinks.
 
 ## Purpose
-
 This wiki defines a spatial knowledge architecture. Its 360 points are abstract anchors that can represent and connect the whole range of place structures—not merely 360 angular positions on one flat circumference. The circle remains the governing base form because the supplied *Etz Chaim* passage explicitly describes the space as circular and equal on every side. The 360° circle supplies closure and the first address model; the architecture extends into the interior and into three-dimensional and nested spatial structures.
 
 The 360 index values are stable addresses, not physical angles, ontological ranks, or a claim that reality contains only 360 places. Each anchor may resolve to a source-grounded page with its own spatial type, boundary, coordinate frame, content, and relations. Unassigned anchors stay unassigned.
@@ -20,6 +19,7 @@ The 360 index values are stable addresses, not physical angles, ontological rank
 - [360 abstract anchor registry](PLACE_360_POINT_REGISTRY.json)
 - [Neural place-generation algorithm](NEURAL_PLACE_GENERATION_ALGORITHM.md)
 - [Source/interpretation/implementation boundaries](EVIDENCE_AND_BOUNDARY_RULES.md)
+- [Oral transmission, source authority, asmachta and Talmudic method](ORAL_TRANSMISSION_SOURCE_AUTHORITY_AND_TALMUDIC_METHOD.md)
 - [Image assets and provenance](IMAGE_ASSET_REGISTER.md)
 
 ## Architecture at a glance
