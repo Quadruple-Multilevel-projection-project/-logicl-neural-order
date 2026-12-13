@@ -20,6 +20,7 @@ The 360 index values are stable addresses, not physical angles, ontological rank
 - [Neural place-generation algorithm](NEURAL_PLACE_GENERATION_ALGORITHM.md)
 - [Source/interpretation/implementation boundaries](EVIDENCE_AND_BOUNDARY_RULES.md)
 - [Oral transmission, source authority, asmachta and Talmudic method](ORAL_TRANSMISSION_SOURCE_AUTHORITY_AND_TALMUDIC_METHOD.md)
+- [Foundational axioms — staged disclosure and recipient readiness](NEURAL_WIKIPEDIA_AXIOMS.md)
 - [Image assets and provenance](IMAGE_ASSET_REGISTER.md)
 
 ## Architecture at a glance
